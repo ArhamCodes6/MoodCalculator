@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Base UI -->
+    <color name="white">#FFFFFF</color>
+    <color name="bg_main">#F0F4FF</color>
+    <color name="text_primary">#2D2D2D</color>
+    <color name="text_secondary">#888888</color>
+    <color name="divider">#EEEEEE</color>
+    <color name="slider_inactive">#E0E0E0</color>
+
+    <!-- Accent colors -->
+    <color name="accent_indigo">#5C6BC0</color>
+    <color name="accent_indigo_alpha">#335C6BC0</color>
+    <color name="accent_teal">#26A69A</color>
+    <color name="accent_teal_alpha">#3326A69A</color>
+
+    <!-- Mood: Burnt Out -->
+    <color name="mood_burnout_bg">#FFE0E0</color>
+    <color name="mood_burnout_accent">#E57373</color>
+
+    <!-- Mood: Stressed -->
+    <color name="mood_stressed_bg">#FFECB3</color>
+    <color name="mood_stressed_accent">#FFB300</color>
+
+    <!-- Mood: Excited -->
+    <color name="mood_excited_bg">#FFF9C4</color>
+    <color name="mood_excited_accent">#FDD835</color>
+
+    <!-- Mood: Calm & Productive -->
+    <color name="mood_calm_bg">#E8F5E9</color>
+    <color name="mood_calm_accent">#66BB6A</color>
+
+    <!-- Mood: Happy -->
+    <color name="mood_happy_bg">#E3F2FD</color>
+    <color name="mood_happy_accent">#42A5F5</color>
+
+    <!-- Mood: Focused -->
+    <color name="mood_focused_bg">#E8EAF6</color>
+    <color name="mood_focused_accent">#5C6BC0</color>
+
+    <!-- Mood: Mellow -->
+    <color name="mood_mellow_bg">#F3E5F5</color>
+    <color name="mood_mellow_accent">#AB47BC</color>
+
+    <!-- Mood: Overwhelmed -->
+    <color name="mood_overwhelmed_bg">#FFCCBC</color>
+    <color name="mood_overwhelmed_accent">#FF7043</color>
+
+    <!-- Mood: Okay -->
+    <color name="mood_okay_bg">#F1F8E9</color>
+    <color name="mood_okay_accent">#9CCC65</color>
+</resources>

@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@color/white">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <!-- Handle bar -->
+        <View
+            android:layout_width="48dp"
+            android:layout_height="4dp"
+            android:background="@drawable/bg_handle"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginBottom="16dp"/>
+
+        <!-- Title -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="🧠 How This Works"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:textColor="@color/text_primary"
+            android:layout_marginBottom="10dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Your mood is calculated using a weighted scoring system across three internal dimensions:"
+            android:textSize="14sp"
+            android:textColor="@color/text_secondary"
+            android:lineSpacingExtra="4dp"
+            android:layout_marginBottom="16dp"/>
+
+        <!-- Score rows -->
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="horizontal" android:layout_marginBottom="10dp">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="⚡" android:textSize="20sp" android:layout_marginEnd="10dp"/>
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="vertical">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="Energy Score" android:textStyle="bold" android:textSize="14sp"
+                    android:textColor="@color/text_primary"/>
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="Driven by sleep quality, music type, and balanced social interaction."
+                    android:textSize="13sp" android:textColor="@color/text_secondary" android:lineSpacingExtra="3dp"/>
+            </LinearLayout>
+        </LinearLayout>
+
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="horizontal" android:layout_marginBottom="10dp">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="😰" android:textSize="20sp" android:layout_marginEnd="10dp"/>
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="vertical">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="Stress Score" android:textStyle="bold" android:textSize="14sp"
+                    android:textColor="@color/text_primary"/>
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="Influenced by poor sleep, gloomy weather, and isolation or overcrowding."
+                    android:textSize="13sp" android:textColor="@color/text_secondary" android:lineSpacingExtra="3dp"/>
+            </LinearLayout>
+        </LinearLayout>
+
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="horizontal" android:layout_marginBottom="16dp">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="🌟" android:textSize="20sp" android:layout_marginEnd="10dp"/>
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="vertical">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="Positivity Score" android:textStyle="bold" android:textSize="14sp"
+                    android:textColor="@color/text_primary"/>
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="Boosted by sunny weather, restful sleep, and moderate social engagement."
+                    android:textSize="13sp" android:textColor="@color/text_secondary" android:lineSpacingExtra="3dp"/>
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- Divider -->
+        <View android:layout_width="match_parent" android:layout_height="1dp"
+            android:background="@color/divider" android:layout_marginBottom="16dp"/>
+
+        <!-- Tips -->
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="💡 Tips to Improve Your Mood"
+            android:textSize="16sp" android:textStyle="bold"
+            android:textColor="@color/text_primary" android:layout_marginBottom="10dp"/>
+
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="😴  Improve your mood by getting better sleep — it affects everything."
+            android:textSize="13sp" android:textColor="@color/text_secondary"
+            android:lineSpacingExtra="3dp" android:layout_marginBottom="6dp"/>
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="☀️  Go outside for sunlight. Even 15 minutes makes a real difference."
+            android:textSize="13sp" android:textColor="@color/text_secondary"
+            android:lineSpacingExtra="3dp" android:layout_marginBottom="6dp"/>
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="🎵  Calm music can reduce stress and improve focus significantly."
+            android:textSize="13sp" android:textColor="@color/text_secondary"
+            android:lineSpacingExtra="3dp" android:layout_marginBottom="6dp"/>
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="👥  Balance your social battery — too little or too much both drain you."
+            android:textSize="13sp" android:textColor="@color/text_secondary"
+            android:lineSpacingExtra="3dp" android:layout_marginBottom="20dp"/>
+
+        <!-- Got it button -->
+        <Button
+            android:id="@+id/btnGotIt"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:text="Got it!"
+            android:textStyle="bold"
+            android:textColor="@color/white"
+            android:background="@drawable/bg_button_dark"
+            style="?attr/borderlessButtonStyle"/>
+
+        <Space android:layout_width="match_parent" android:layout_height="8dp"/>
+
+    </LinearLayout>
+</ScrollView>
